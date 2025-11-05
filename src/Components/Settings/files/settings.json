@@ -1,0 +1,8 @@
+{
+  "SIGNUP_OPEN": {
+    "value": true,
+    "type": "boolean",
+    "description": "Allow users to sign up",
+    "section": "Signup"
+  }
+}

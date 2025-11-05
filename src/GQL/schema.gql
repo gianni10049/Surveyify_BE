@@ -1,0 +1,203 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type AccountsModel {
+  _id: String!
+  active: Boolean
+  birthday_date: DateTime
+  code_recovery_try: Float
+  email: String
+  name: String
+  new_account: Boolean
+  profile_pic: String
+  sex: String
+  surname: String
+  temporary_code_recovery: String
+}
+
+type CommonResponseGql {
+  account: AccountsModel
+  new_uuid: String
+  refreshToken: String
+  response: String!
+  responseStatus: Boolean!
+  token: String
+}
+
+input CopyCreateInputGql {
+  active: Boolean
+  description: String
+  key: String!
+  lang: String!
+  title: String
+  value: String!
+}
+
+input CopyGetInputGql {
+  _id: String
+  key: String
+  lang: String
+}
+
+input CopyListInputGql {
+  lang: String!
+}
+
+type CopyModel {
+  _id: String!
+  active: Boolean!
+  createdAt: DateTime!
+  deletedAt: DateTime
+  description: String
+  key: String!
+  lang: String!
+  title: String
+  updatedAt: DateTime!
+  value: String!
+}
+
+input CopyUpdateInputGql {
+  active: Boolean
+  deletedAt: DateTime
+  description: String
+  lang: String
+  title: String
+  value: String
+}
+
+input CountriesListInputGql {
+  active: Boolean!
+}
+
+type CountriesModel {
+  _id: String!
+  active: Boolean
+  dial_code: String!
+  flag: String
+  name: String!
+}
+
+input CountryCreateInputGql {
+  active: Boolean
+  dial_code: String!
+  flag: String
+  name: String!
+}
+
+input CountryGetInputGql {
+  dial_code: String
+  id: String
+  name: String
+}
+
+input CountryUpdateInputGql {
+  active: Boolean
+  dial_code: String
+  flag: String
+  name: String
+}
+
+"""
+A date-time string at UTC, such as 2019-12-03T09:54:33Z, compliant with the date-time format.
+"""
+scalar DateTime
+
+input LoginGql {
+  email: String!
+  password: String!
+}
+
+input MediaCreateInputGql {
+  active: Boolean
+  description: String
+  key: String!
+  title: String
+  value: String!
+}
+
+input MediaGetInputGql {
+  _id: String
+  key: String
+}
+
+type MediaModel {
+  _id: String!
+  active: Boolean!
+  createdAt: DateTime!
+  deletedAt: DateTime
+  description: String
+  key: String!
+  title: String
+  updatedAt: DateTime!
+  value: String!
+}
+
+input MediaUpdateInputGql {
+  active: Boolean
+  deletedAt: DateTime
+  description: String
+  title: String
+  value: String
+}
+
+type Mutation {
+  assignPermissions(account_uuid: ID!, keys: [String!]!): Boolean!
+  copyCreate(data: CopyCreateInputGql!): CopyModel!
+  copyUpdate(data: CopyGetInputGql!, update: CopyUpdateInputGql!): CopyModel!
+  countryCreate(data: CountryCreateInputGql!): CountriesModel!
+  countryUpdate(data: CountryGetInputGql!, update: CountryUpdateInputGql!): MediaModel!
+  mediaCreate(data: MediaCreateInputGql!): MediaModel!
+  mediaUpdate(data: MediaGetInputGql!, update: MediaUpdateInputGql!): MediaModel!
+  passwordRecoveryCodeConfirm(data: PasswordRecoverySendCodeConfirmGql!): CommonResponseGql!
+  passwordRecoveryConfirm(data: PasswordRecoveryConfirmGql!): CommonResponseGql!
+  passwordRecoverySendCode(data: PasswordRecoverySendCodeGql!): CommonResponseGql!
+  refreshToken(refreshToken: String!): CommonResponseGql!
+}
+
+input PasswordRecoveryConfirmGql {
+  email: String!
+  password: String!
+  temporary_code: String!
+}
+
+input PasswordRecoverySendCodeConfirmGql {
+  email: String!
+  temporary_code: String!
+}
+
+input PasswordRecoverySendCodeGql {
+  email: String!
+}
+
+type Query {
+  copyGet(data: CopyGetInputGql!): CopyModel!
+  copyList(data: CopyListInputGql!): [CopyModel!]!
+  countriesList(data: CountriesListInputGql!): [CountriesModel!]!
+  countryGet(data: CountryGetInputGql!): CountriesModel!
+  getMe: AccountsModel!
+  getSetting(data: SettingGetInputGql!): SettingsModel!
+  getVersion: String!
+  havePermission(key: String!): Boolean!
+  login(data: LoginGql!): CommonResponseGql!
+  mediaGet(data: MediaGetInputGql!): MediaModel!
+  mediaList: [MediaModel!]!
+}
+
+input SettingGetInputGql {
+  key: String!
+}
+
+type SettingsModel {
+  _id: String!
+  active: Boolean
+  createdAt: DateTime
+  description: String
+  editable: Boolean
+  key: String!
+  label: String
+  options: String
+  section: String!
+  type: String!
+  value: String!
+}

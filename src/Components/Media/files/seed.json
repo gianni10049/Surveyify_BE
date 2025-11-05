@@ -1,0 +1,47 @@
+{
+  "general": {
+    "logo_name": {
+      "title": "Logo name",
+      "description": "The logo of the brand",
+      "value": "Groowy"
+    }
+  },
+  "homepage": {
+    "top_container": {
+      "title": "Top container bg image",
+      "description": "The background image of the top container",
+      "value": "https://groowy-bucket.fra1.cdn.digitaloceanspaces.com/media/bg_home.png"
+    },
+    "banner": {
+      "title": "Banner bg image",
+      "description": "The background image of the banner",
+      "value": "https://groowy-bucket.fra1.cdn.digitaloceanspaces.com/media/bg_banner.png"
+    }
+  },
+  "wisdom": {
+    "top_container": {
+      "title": "Wisdom man page",
+      "description": "The top image of the wisdom man page",
+      "value": "https://groowy-bucket.fra1.cdn.digitaloceanspaces.com/media/wisdom_man.png"
+    },
+    "leaf": {
+        "title": "Leaf image",
+        "description": "The leaf image",
+        "value": "https://groowy-bucket.fra1.cdn.digitaloceanspaces.com/media/leaf.png"
+    }
+  },
+  "wisdom_detail": {
+    "top_container": {
+      "title": "Wisdom detail page",
+      "description": "The top image of the wisdom detail page",
+      "value": "https://groowy-bucket.fra1.cdn.digitaloceanspaces.com/media/wisdom_man.png"
+    }
+  },
+  "blog": {
+    "top_container": {
+      "title": "Blog page",
+      "description": "The top image of the blog page",
+      "value": "https://groowy-bucket.fra1.cdn.digitaloceanspaces.com/media/blog_woman.png"
+    }
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "general": {
+    "logo_name": {
+      "title": "Logo name",
+      "description": "The logo of the brand",
+      "value": "Groowy"
+    },
+    "password": {
+      "title": "Password",
+      "description": "The password of the user",
+      "value": "Password"
+    },
+    "email": {
+      "title": "E-mail",
+      "description": "The e-mail of the user",
+      "value": "E-mail"
+    },
+    "password_hint_letters": {
+      "title": "Password hint letters",
+      "description": "The password hint letters",
+      "value": "Almeno una lettera maiuscola, una minuscola ed un numero"
+    },
+    "password_hint_length": {
+      "title": "Password hint length",
+      "description": "The password hint length",
+      "value": "Almeno 8 caratteri"
+    },
+    "password_hint_special": {
+      "title": "Password hint special",
+      "description": "The password hint special",
+      "value": "Almeno un carattere speciale"
+    },
+    "terms": {
+      "title": "Terms",
+      "description": "The terms of the service",
+      "value": "Termini e condizioni"
+    },
+    "privacy_policy": {
+      "title": "Privacy",
+      "description": "The privacy policy",
+      "value": "Privacy Policy"
+    },
+    "and": {
+      "title": "And",
+      "description": "The and text",
+      "value": "e"
+    }
+  },
+  "buttons": {
+    "enter": {
+      "title": "Accedi",
+      "description": "The login button",
+      "value": "Accedi Ora"
+    },
+    "next": {
+      "title": "Next",
+      "description": "The next button",
+      "value": "Avanti"
+    },
+    "continue": {
+      "title": "Continue",
+      "description": "The continue button",
+      "value": "Continua"
+    },
+    "send": {
+      "title": "Send",
+      "description": "The send text",
+      "value": "Invia"
+    },
+    "confirm": {
+      "title": "Confirm",
+      "description": "The confirm text",
+      "value": "Conferma"
+    },
+    "discover_more": {
+      "title": "Discover more",
+      "description": "The discover more text",
+      "value": "Scopri di più"
+    }
+  },
+  "tab_bar": {
+    "home": {
+      "title": "Home",
+      "description": "The home tab",
+      "value": "Home"
+    },
+    "plants": {
+      "title": "Plants",
+      "description": "The plants tab",
+      "value": "Piante"
+    },
+    "plant_sitter": {
+      "title": "Plantsitter",
+      "description": "The Plantsitter tab",
+      "value": "Plantsitter"
+    },
+    "blog": {
+      "title": "Blog",
+      "description": "The blog tab",
+      "value": "Blog"
+    }
+  },
+  "login": {
+    "subtitle": {
+      "title": "Login subtitle",
+      "description": "The subtitle of the login page",
+      "value": "Entra"
+    },
+    "remember_me": {
+      "title": "Remember me",
+      "description": "The remember me text",
+      "value": "Ricordami"
+    },
+    "forgot_password": {
+      "title": "Forgot password",
+      "description": "The forgot password text",
+      "value": "Password dimenticata?"
+    },
+    "new_member": {
+      "title": "New member",
+      "description": "The new member text",
+      "value": "Nuovo membro?"
+    },
+    "register_now": {
+      "title": "Register now",
+      "description": "The register now text",
+      "value": "Registrati"
+    }
+  },
+  "registration_type": {
+    "subtitle": {
+      "title": "Login type subtitle",
+      "description": "The subtitle of the login type page",
+      "value": "Scegli metodo di registrazione"
+    },
+    "or": {
+      "title": "Or",
+      "description": "The or text",
+      "value": "Altrimenti"
+    },
+    "already_member": {
+      "title": "Already member",
+      "description": "The already member text",
+      "value": "Già registrato?"
+    },
+    "enter": {
+      "title": "Enter",
+      "description": "The enter text",
+      "value": "Accedi"
+    }
+  },
+  "registration": {
+    "subtitle": {
+      "title": "Registration subtitle",
+      "description": "The subtitle of the registration page",
+      "value": "Registrati"
+    },
+    "acceptance": {
+      "title": "Acceptance",
+      "description": "The acceptance text",
+      "value": "Iscrivendoti accetti"
+    },
+    "register": {
+      "title": "Register",
+      "description": "The register text",
+      "value": "Iscriviti"
+    }
+  },
+  "recovery_password_send": {
+    "subtitle": {
+      "title": "Recovery password subtitle",
+      "description": "The subtitle of the recovery password send email page",
+      "value": "Recupera password"
+    },
+    "help": {
+      "title": "Recovery password subtitle 2",
+      "description": "The subtitle 2 of the recovery password send email page",
+      "value": "Inserisci la mail associata al tuo account"
+    }
+  },
+  "recovery_password_code": {
+    "subtitle": {
+      "title": "Recovery password subtitle",
+      "description": "The subtitle of the recovery password send code page",
+      "value": "Recupera password"
+    },
+    "help": {
+      "title": "Recovery password subtitle 2",
+      "description": "The subtitle 2 of the recovery password send code page",
+      "value": "Inserisci il codice ricevuto via mail"
+    }
+  },
+  "recovery_password_update": {
+    "subtitle": {
+      "title": "Recovery password subtitle",
+      "description": "The subtitle of the recovery password update password page",
+      "value": "Recupera password"
+    },
+    "help": {
+      "title": "Recovery password subtitle 2",
+      "description": "The subtitle 2 of the recovery password update password page",
+      "value": "Digita la tua nuova password"
+    }
+  },
+  "recovery_password_confirm": {
+    "subtitle": {
+      "title": "Recovery password subtitle",
+      "description": "The subtitle of the recovery password update password page",
+      "value": "Recupera password"
+    },
+    "help": {
+      "title": "Recovery password subtitle 2",
+      "description": "The subtitle 2 of the recovery password update password page",
+      "value": "Password modificata con successo!"
+    }
+  },
+  "homepage": {
+    "banner_title": {
+      "title": "Banner title",
+      "description": "The title of the banner",
+      "value": "Il tuo diario \ndelle piante"
+    },
+    "banner_button": {
+      "title": "Banner button",
+      "description": "The title of the banner button",
+      "value": "Aggiungi ora"
+    },
+    "welcome_title": {
+      "title": "Welcome title",
+      "description": "The title of the welcome section",
+      "value": "Ciao"
+    },
+    "welcome_subtitle": {
+      "title": "Welcome subtitle",
+      "description": "The subtitle of the welcome section",
+      "value": "Trova un plant sitter"
+    },
+    "search_placeholder": {
+      "title": "Search placeholder",
+      "description": "The placeholder of the search input",
+      "value": "Milano"
+    },
+    "near_you": {
+      "title": "Near you",
+      "description": "The near you text",
+      "value": "Vicino a te"
+    },
+    "explore_by_speciality": {
+      "title": "Explore by speciality",
+      "description": "The explore by speciality text",
+      "value": "Esplora per specialità"
+    },
+    "wisdom": {
+      "title": "Wisdom",
+      "description": "The wisdom text",
+      "value": "Dice il saggio"
+    },
+    "green_thumb": {
+      "title": "Wisdom",
+      "description": "The wisdom text",
+      "value": "Per i pollici verdi"
+    }
+  },
+  "wisdom": {
+    "page_title": {
+      "title": "Wisdom title",
+      "description": "The title of the wisdom section",
+      "value": "Dice il saggio"
+    },
+    "page_subtitle": {
+      "title": "Wisdom subtitle",
+      "description": "The subtitle of the wisdom section",
+      "value": "Perle di saggezza pret-a-porter"
+    },
+    "week_title": {
+      "title": "Week title",
+      "description": "The title of the week section",
+      "value": "La perla della settimana"
+    },
+    "old_title": {
+      "title": "Old title",
+      "description": "The title of the old section",
+      "value": "Le perle del passato"
+    }
+  },
+  "wisdom_detail": {
+    "related_articles": {
+      "title": "Related articles",
+      "description": "The related articles text",
+      "value": "Articoli correlati dal blog"
+    }
+  },
+  "blog": {
+    "page_title": {
+      "title": "Blog title",
+      "description": "The title of the blog section",
+      "value": "Plant pal"
+    },
+    "page_subtitle": {
+      "title": "Blog subtitle",
+      "description": "The subtitle of the blog section",
+      "value": "Ispirazioni, novità, consigli per la cura del tuo verde (e non)"
+    },
+    "on_evidence": {
+      "title": "Blog on evidence",
+      "description": "The blog on evidence text",
+      "value": "In evidenza"
+    },
+    "trend_arguments": {
+      "title": "Trend arguments",
+      "description": "The trend arguments text",
+      "value": "Argomenti in trend"
+    }
+  }
+}

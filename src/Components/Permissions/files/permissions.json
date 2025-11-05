@@ -1,0 +1,8 @@
+{
+  "ASSIGN_PERMISSIONS": {
+    "description": "Create a new forum"
+  },
+  "LOGIN_ACCESS": {
+    "description": "Login to the site"
+  }
+}
